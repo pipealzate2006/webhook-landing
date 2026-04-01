@@ -1,0 +1,28 @@
+.store-page {
+  max-width: 900px;
+  width: 100%;
+}
+
+.store-page__title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 0.25rem;
+  background: linear-gradient(135deg, #a78bfa, #6366f1);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.store-page__subtitle {
+  text-align: center;
+  color: #888;
+  margin-bottom: 2.5rem;
+  font-size: 1rem;
+}
+
+.store-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}

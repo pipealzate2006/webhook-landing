@@ -1,0 +1,28 @@
+.checkout-summary {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #12121f;
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+}
+
+.checkout-summary__icon {
+  font-size: 2rem;
+}
+
+.checkout-summary__info {
+  flex: 1;
+}
+
+.checkout-summary__info strong {
+  color: #e0e0f0;
+  display: block;
+  margin-bottom: 0.15rem;
+}
+
+.checkout-summary__info .product-price {
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}

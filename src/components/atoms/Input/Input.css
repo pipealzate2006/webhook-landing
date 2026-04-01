@@ -1,0 +1,36 @@
+.form-field {
+  margin-bottom: 1.25rem;
+}
+
+.form-field label {
+  display: block;
+  font-size: 0.85rem;
+  color: #a0a0c0;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+.form-field input {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  background: #12121f;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+  color: #e0e0e0;
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+.form-field input:focus {
+  border-color: #6366f1;
+}
+
+.form-field input::placeholder {
+  color: #555;
+}
+
+.form-field input[readonly] {
+  color: #666;
+  cursor: default;
+}

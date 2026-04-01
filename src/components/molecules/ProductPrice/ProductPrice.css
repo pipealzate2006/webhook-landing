@@ -1,0 +1,16 @@
+.product-price {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #a78bfa;
+  margin-bottom: 1rem;
+}
+
+.currency-tag {
+  font-size: 0.75rem;
+  font-weight: 500;
+  background: #2a2a4a;
+  color: #888;
+  padding: 0.15rem 0.5rem;
+  border-radius: 6px;
+  vertical-align: middle;
+}
