@@ -42,7 +42,7 @@ export function StorePage() {
       const body = {
         orderId,
         customerName,
-        phoneNumber,
+        phoneNumber: `+57${phoneNumber}`,
         productName: selected.name,
         amount: selected.price,
         currency: selected.currency,

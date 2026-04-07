@@ -48,7 +48,7 @@ export function CheckoutForm({
         id="phoneNumber"
         label="Teléfono"
         type="tel"
-        placeholder="+573013237026"
+        placeholder="3013237026"
         value={phoneNumber}
         onChange={(e) => onPhoneNumberChange(e.target.value)}
         required
