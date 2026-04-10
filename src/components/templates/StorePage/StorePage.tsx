@@ -7,8 +7,7 @@ import { ProductCard } from "../../organisms/ProductCard";
 import { CheckoutForm } from "../../organisms/CheckoutForm";
 import "./StorePage.css";
 
-const API_URL =
-  "https://svnnqvwoce.execute-api.us-east-1.amazonaws.com/dev/8239/appnol/archetype/api/v1/purchase";
+const API_URL = `${import.meta.env.VITE_API_URL}/webhook-sms/api/v1/purchase`;
 
 export function StorePage() {
   const [selected, setSelected] = useState<Product | null>(null);
